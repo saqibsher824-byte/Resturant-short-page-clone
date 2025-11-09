@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Bad+Script&family=Pinyon+Script&display=swap');
+;
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+/* reusable code */
+/* ************************************** */
+:root {
+    --color-white--: white;
+    --hfont--: "Bad Script",
+        cursive;
+
+}
+.textt{
+    text-transform: capitalize;
+}
+.orange-c {
+    color: orange;
+}
+
+section {
+    padding: 20px 0;
+}
+
+.overlay {
+    background-color: rgba(34, 34, 34, 0.801);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    opacity: 0.6;
+    top: 0;
+    left: 0;
+    border-radius: 10px;
+}
+
+.overla {
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    opacity: 0.6;
+    top: 0;
+    left: 0;
+    border-radius: 10px;
+}
+
+section h3 {
+    font-family: var(--hfont--);
+    font-weight: bolder;
+
+}
+
+/* ************************************** */
+.cutom-p {
+    color: white;
+    background: #c41010;
+}
+
+.positio {
+    position: relative;
+    z-index: 100;
+}
+
+.mx {
+    padding-right: 40px;
+}
+
+.btn1-out:hover {
+    cursor: pointer;
+    background-color: yellow !important;
+    color: aliceblue;
+}
+
+.color h1 {
+    font-family: var(--hfont--);
+}
+
+.phone-no,
+.time,
+.logo,
+.color,
+.top-btn {
+    color: white;
+    position: relative;
+    z-index: 9999;
+
+}
+
+.container {
+    text-transform: capitalize;
+}
+
+.logo {
+    font-weight: bolder;
+
+    font-family: var(--hfont--)
+}
+
+nav li a {
+    color: white !important;
+    position: relative;
+    z-index: 9999;
+}
+
+nav li a:focus {
+    color: yellow !important;
+
+}
+nav li a:active {
+    color: yellow !important;
+
+}
+
+nav li a:hover {
+    text-decoration: underline;
+    color: rgb(94, 197, 228) !important;
+    transition: 2s all;
+
+}
+
+header {
+
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/hero-carousel/hero-carousel-2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    z-index: 100;
+
+}
+
+.after-hero {
+    background-color: rgb(253, 238, 211);
+}
+
+.after-hero div {
+    border: none;
+    outline: none;
+}
+
+.after-hero h5 {
+    font-family: var(--hfont--);
+    font-weight: bolder;
+    font-size: 1.5rem;
+
+}
+
+.card-text {
+    font-size: 14px;
+}
+
+.after-hero ul {
+
+    list-style-type: none;
+    padding-left: 0;
+
+}
+
+.after-hero li {
+    font-size: 14px;
+}
+
+.after-hero li::before {
+    content: "";
+
+    display: inline-block;
+
+
+    width: 30px;
+    height: 30px;
+
+
+    background-image: url("../img/a.avif");
+    background-size: contain;
+    background-repeat: no-repeat;
+
+
+    margin-right: 8px;
+
+    vertical-align: middle;
+
+}
+
+
+.reason h3 {
+    font-family: var(--hfont--);
+    font-weight: bolder;
+}
+
+.r-bg {
+    background-color: #f3f3f3;
+}
+
+.r-bg h2 {
+    color: orange;
+}
+
+.r-bg h5 {
+    font-family: var(--hfont--);
+    font-weight: bolder;
+    font-size: 24px;
+}
+
+.selec a {
+    text-decoration: none;
+    color: rgb(145, 137, 137);
+    font-family: var(--hfont--);
+    font-weight: bold;
+}
+
+.selec a:focus {
+    color: orange;
+}
+
+.b {
+    font-size: 13px;
+    color: rgb(179, 171, 171);
+}
+
+b {
+    color: orange;
+}
+
+
+.ul li {
+    font-size: 1rem;
+    color: rgb(8, 8, 8);
+    font-weight: 500;
+
+}
+
+.fs {
+    font-size: 14px;
+}
+
+.bn {
+    border: none;
+    outline: none;
+}
+
+.heigh {
+    height: 70vh;
+
+
+
+
+}
+
+.rate {
+    border-bottom: 5px solid orange;
+}
+
+.form1 input {
+    border: 1px solid rgb(148, 143, 143);
+}
+
+.form {
+    background: #eeecec;
+    border: 5px;
+}
+
+.tab {
+    background-color: orange;
+}
+
+.tab:hover {
+    background-color: rgb(219, 168, 73);
+}
+
+.ima {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.p {
+    position: relative;
+}
+
+.ch {
+    position: absolute;
+    bottom: 0;
+    color: black;
+    font-size: 15px;
+    font-weight: bolder;
+    background-color: #f3f3f3;
+}
+
+.cb {
+    position: absolute;
+    bottom: 0;
+    top: 30px;
+    color: black;
+    font-size: 12px;
+}
+
+.cb h6 {
+    color: rgb(73, 70, 70);
+    text-transform: capitalize;
+}
+
+.cb p {
+    color: rgb(117, 114, 114);
+    font-size: 10px;
+}
+
+.z-index {
+    position: relative;
+    z-index: 9999;
+    color: #eeecec;
+}
+
